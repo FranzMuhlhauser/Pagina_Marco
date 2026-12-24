@@ -1,0 +1,82 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Imagen del taller de Desarmaduría Marco Silva",
+      "imageUrl": "/images/inicio/WhatsApp Image 2025-11-17 at 12.40.03_resultado.webp",
+      "imageHint": "auto workshop"
+    },
+    {
+      "id": "part-engine",
+      "description": "Motor de automóvil",
+      "imageUrl": "https://images.unsplash.com/photo-1717068341695-9d33ffb66968?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXIlMjBlbmdpbmV8ZW58MHx8fHwxNzYyOTYxNDk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car engine"
+    },
+    {
+      "id": "part-transmission",
+      "description": "Caja de cambios",
+      "imageUrl": "https://images.unsplash.com/photo-1606128031531-52ae98c9707a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYXIlMjB0cmFuc21pc3Npb258ZW58MHx8fHwxNzYzMDQ5ODA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car transmission"
+    },
+    {
+      "id": "part-door",
+      "description": "Puerta de auto",
+      "imageUrl": "https://images.unsplash.com/photo-1588829274539-f346ce6dbde0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBkb29yfGVufDB8fHx8MTc2MzA0OTgwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car door"
+    },
+    {
+      "id": "part-hood",
+      "description": "Capó de auto",
+      "imageUrl": "https://images.unsplash.com/photo-1658122603753-21d71c4449f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXIlMjBob29kfGVufDB8fHx8MTc2Mjk2MDMwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car hood"
+    },
+    {
+      "id": "part-bumper",
+      "description": "Parachoques de auto",
+      "imageUrl": "https://images.unsplash.com/photo-1625688421775-15590e9b82f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYXIlMjBidW1wZXJ8ZW58MHx8fHwxNzYzMDQ5ODA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car bumper"
+    },
+    {
+      "id": "part-headlight",
+      "description": "Faro delantero",
+      "imageUrl": "https://images.unsplash.com/photo-1589750602846-60028879da9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjYXIlMjBoZWFkbGlnaHR8ZW58MHx8fHwxNzYzMDQ5ODA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car headlight"
+    },
+    {
+      "id": "part-wheel",
+      "description": "Rueda y neumático",
+      "imageUrl": "https://images.unsplash.com/photo-1577520535358-36fca4076e9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXIlMjB3aGVlbHxlbnwwfHx8fDE3NjMwMjg3ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car wheel"
+    },
+    {
+      "id": "part-seat",
+      "description": "Asiento de conductor",
+      "imageUrl": "https://images.unsplash.com/photo-1616196334411-1d8d09708ca6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYXIlMjBzZWF0fGVufDB8fHx8MTc2MzA0OTgwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car seat"
+    },
+    {
+      "id": "part-steering-wheel",
+      "description": "Volante de auto",
+      "imageUrl": "https://images.unsplash.com/photo-1524114051012-0a2aa8dae4e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdGVlcmluZyUyMHdoZWVsfGVufDB8fHx8MTc2MzA0OTgwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "steering wheel"
+    },
+    {
+      "id": "part-suspension",
+      "description": "Amortiguador de suspensión",
+      "imageUrl": "https://images.unsplash.com/photo-1679709161252-0229a8a9b586?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjYXIlMjBzdXNwZW5zaW9ufGVufDB8fHx8MTc2MzAwMjkxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car suspension"
+    },
+    {
+      "id": "part-radiator",
+      "description": "Radiador de coche",
+      "imageUrl": "https://images.unsplash.com/photo-1655228018644-0fa8253dbde1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjByYWRpYXRvcnxlbnwwfHx8fDE3NjMwNDk4MDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car radiator"
+    },
+    {
+      "id": "part-exhaust",
+      "description": "Sistema de escape",
+      "imageUrl": "https://images.unsplash.com/photo-1572435759312-848041b1d659?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYXIlMjBleGhhdXN0fGVufDB8fHx8MTc2Mjk3Nzg4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car exhaust"
+    }
+  ]
+}

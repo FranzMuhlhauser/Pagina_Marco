@@ -1,0 +1,13 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    
+    // Cualquiera puede leer cualquier archivo.
+    match /{allPaths=**} {
+      allow read;
+      // La escritura no está permitida desde esta aplicación cliente.
+      allow write: if false;
+    }
+  }
+}
